@@ -2,6 +2,8 @@
 
 Copy some JSON, run one command, and get typed code in your file.
 
+Try it in your browser without installing: **[devarmory.org/json-to-typescript/](https://devarmory.org/json-to-typescript/)** · **[devarmory.org/json-to-zod/](https://devarmory.org/json-to-zod/)**
+
 ## How to use it
 
 **Paste JSON as code**
