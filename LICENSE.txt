@@ -1,0 +1,8 @@
+Copyright (c) 2026 Supply4u. All rights reserved.
+
+You may install and use this extension free of charge, for personal or commercial work.
+Code that the extension generates from your JSON is yours to use without restriction.
+You may not resell the extension or republish it as your own.
+
+THE EXTENSION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE
+EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM OR DAMAGES ARISING FROM ITS USE.

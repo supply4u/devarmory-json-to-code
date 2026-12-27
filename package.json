@@ -1,0 +1,49 @@
+{
+  "name": "devarmory-json-to-code",
+  "displayName": "DevArmory: JSON to Zod, TypeScript, Pydantic & Go",
+  "description": "Paste JSON as a Zod schema, TypeScript interface, Pydantic model, Go struct or SQL table. Spots optional and nullable fields. Works offline.",
+  "version": "1.0.0",
+  "publisher": "supply4u",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "homepage": "https://devarmory.org/json-to-zod/?utm_source=vscode&utm_medium=marketplace",
+  "bugs": { "url": "https://devarmory.org/contact/" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Programming Languages", "Formatters", "Other"],
+  "keywords": ["json to zod", "json to typescript", "json to pydantic", "json to go", "paste json as code"],
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#090d16", "theme": "dark" },
+  "pricing": "Free",
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "commands": [
+      { "command": "devarmory.pasteAsZod", "title": "Paste JSON as Zod Schema", "category": "DevArmory" },
+      { "command": "devarmory.pasteAsTypeScript", "title": "Paste JSON as TypeScript Interface", "category": "DevArmory" },
+      { "command": "devarmory.pasteAsPydantic", "title": "Paste JSON as Pydantic Model", "category": "DevArmory" },
+      { "command": "devarmory.pasteAsGo", "title": "Paste JSON as Go Struct", "category": "DevArmory" },
+      { "command": "devarmory.pasteAsSql", "title": "Paste JSON as SQL Table", "category": "DevArmory" },
+      { "command": "devarmory.convertJson", "title": "Convert JSON to Code…", "category": "DevArmory" },
+      { "command": "devarmory.openWebsite", "title": "Open More Tools on devarmory.org", "category": "DevArmory" }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "devarmory.convertJson", "when": "editorLangId == json", "group": "1_modification@90" }
+      ]
+    },
+    "configuration": {
+      "title": "DevArmory",
+      "properties": {
+        "devarmory.askForName": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask for a type name before generating code. When off, the name comes from the file, or is RootObject for pasted JSON."
+        }
+      }
+    }
+  },
+  "scripts": { "test": "node --test test/core.test.js" }
+}
