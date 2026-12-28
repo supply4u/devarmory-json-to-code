@@ -1,8 +1,8 @@
-# DevArmory: JSON to Zod, TypeScript, Pydantic & Go
+# DevArmory VS Code Extension — JSON to Zod, TypeScript, Pydantic & Go
 
-Copy some JSON, run one command, and get typed code in your file.
+A lightweight **Visual Studio Code extension** that converts copied or open JSON into typed **Zod schemas** (`z.infer`), **TypeScript interfaces**, **Pydantic models**, **Go structs**, or **PostgreSQL tables**.
 
-Try it in your browser without installing: **[devarmory.org/json-to-typescript/](https://devarmory.org/json-to-typescript/)** · **[devarmory.org/json-to-zod/](https://devarmory.org/json-to-zod/)**
+- **Install from VS Code Marketplace:** [DevArmory: JSON to Zod, TypeScript, Pydantic & Go](https://marketplace.visualstudio.com/items?itemName=supply4u.devarmory-json-to-code)
 
 ## How to use it
 
