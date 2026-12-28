@@ -63,7 +63,3 @@ The result is based only on the sample you give it, so check it against your rea
 ## Privacy
 
 Conversion happens on your computer. The extension has no telemetry and makes no network requests. The clipboard is read only when you run a paste command.
-
-## More tools
-
-The same converter and other free developer tools are on [devarmory.org](https://devarmory.org/?utm_source=vscode&utm_medium=marketplace). Questions or bugs: [contact page](https://devarmory.org/contact/).
